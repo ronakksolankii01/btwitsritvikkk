@@ -1,2 +1,3 @@
 # btwitsritvikkk
-this is my first repository
+This is My First Repository.
+Author : Ronak Solanki 
